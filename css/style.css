@@ -1,0 +1,178 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif"; font-size: 16px;margin: 0; color: #F8F8F8
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* CHIA 3 Ô BẰNG NHAU */
+.nav-left,
+.nav-right {
+    flex: 1; 
+    display: flex;
+    justify-content: center;  /* Quan trọng: căn giữa từng nhóm */
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    flex: 0; /* logo có kích thước thật, không giãn */
+}
+
+.navbar a {
+    color: #b30000;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap; /* không cho xuống hàng */
+}
+
+.top-bar{
+    width: 100%;height: 50px; border-bottom: 1px solid #BFBFBF ; line-height: 50px;color: darkred; position: absolute;left: 0;top: 0;z-index:20
+}
+header{
+    width: 100%; height: 80px; position: absolute;left: 0;top: 50px;z-index: 20
+}
+.logo{
+    padding-top: 20px; margin: 0 40px;display: block; min-height: 75px
+}
+.logo a{
+    text-decoration: none; font-size: 35px; font-weight: 700; color: darkred
+}
+.logo a:hover{
+    color: red
+}
+.menu{
+    padding-top: 35px
+}
+.menu ul{
+    margin: 0;padding: 0;list-style: none;display: flex
+}
+.menu ul li a{
+    text-decoration: none; padding: 10px 20px; text-transform: uppercase; font-size: 17px; color: darkred
+}
+.menu a:hover{
+    background-color:rgba(212,212,212,1.00); color: darkred 
+}
+.banner{
+    width: 100%; min-height: 500px;position: relative;left: 0;top: 0
+}
+
+.caption{
+    position: absolute; width: 30%;left:35%;top: 40%; text-align: center
+}
+.caption h1 {
+    font-size: 45px; color: darkred
+}
+.caption p {
+    color: #DBDBDB; font-size: 25px
+}
+.img-100{
+	width: 100%; height: auto;
+}
+.logo{
+	margin-top: 20px
+}
+#slide .owl-dots{ position:absolute; bottom: 10px; left:45%;}
+#slide .owl-dots .owl-dot span {
+      width: 12px;
+      height: 12px; 	
+}
+
+#slide .owl-nav { position:absolute; left:0px; top:40%; width:100%; }
+#slide .owl-nav [class*='owl-'] {
+	font-size:80px; /*background:rgba(255,255,255,.5);border:1px solid #fff; */ color:#F5696B
+}
+
+#slide .owl-nav .owl-next{ position:absolute; right:5%;}
+#slide .owl-nav .owl-prev{ position:absolute; left:5%;}
+#slide .owl-nav [class*='owl-']:hover {
+      background:none;border: none;
+      color:#740608;
+      text-decoration: none; }
+
+.title{font-size: 35px}
+
+.vien{border: 1px darkred solid; padding: 10px; border-radius: 5px; min-height: 300px; position: relative; overflow: hidden; margin-top: 20px}
+
+.vien:hover .icon{top: 40%}
+
+.cost{color: darkred}
+
+.icon{ position: absolute;width: 80%; height: 40px; top: 105%; display: flex; justify-content: space-around; left: 10%; transition: all 1s}
+
+.icon a{ ;width: 40px; height: 40px; display: flex; justify-content: center; align-items: center; text-decoration: none;background-color: darkred; color: whitesmoke; border-radius: 50%}
+
+.icon a:hover{background-color: rgba(144,144,144,0.85); color: darkred}
+.text-decoration{
+	text-decoration: none; color: darkred
+}
+.text-decoration:hover{
+	color:red
+}
+#feature{
+	width: 100%; min-height: 400px; background-image: url("../image/sushi.png"); background-repeat: no-repeat; background-size: cover; background-position: bottom center; padding: 20px 0;background-position:left;margin-top: 20px
+}
+#feature1{
+	width: 100%; min-height: 400px; background-image: url("../image/pexels-rajesh-tp-749235-2098143.jpg"); background-repeat: no-repeat; background-size: cover; background-position: bottom center; padding: 20px 0;background-position:left;margin-top: 20px
+}
+
+#feature2{
+	width: 100%; min-height: 400px; background-image: url("../image/pexels-valeriya-30910451.jpg"); background-repeat: no-repeat; background-size: cover; background-position: bottom center; padding: 20px 0;background-position:left;margin-top: 20px
+}
+
+#feature3{
+	width: 100%; min-height: 400px; background-image: url("../image/pexels-airamdphoto-9424914.jpg"); background-repeat: no-repeat; background-size: cover; background-position: bottom center; padding: 20px 0;background-position:left;margin-top: 20px
+}
+
+.vien-w{min-height: 100px; border: 1px solid whitesmoke; padding: 20px; display: flex; flex-direction: column; justify-content: center; align-items: center}
+
+.vien-w a{text-decoration: none;color: darkred; cursor: pointer}
+
+.vien-w a:hover{color: whitesmoke}
+#contact{
+    width: 100%;min-height:  600px; background-image: url("../image/pexels-airamdphoto-9424914.jpg"); background-repeat: no-repeat; background-size: cover;background-position: center center
+}
+.shadow{
+    min-height: 300px; border: 1px solid #A29D9E;box-shadow: 5px 5px 5px gray;padding: 40px
+}
+.form-control{
+    padding: 8px;margin-bottom: 10px;width: 100%
+}
+#more {display: none;}
+#more1 {display: none;}
+#more2 {display: none;}
+#more3 {display: none;}
+.text-den{
+	color:darkblue
+}
+.text-do{
+	color: #740608
+}
+footer{
+    background-color: aliceblue; width: 100%;min-height: 200px;margin-top: 20px; background-image: url("../image/SUSHIDO.png"); background-position: bottom bottom
+}
+.bg-xanh{
+    background-color: #CD4C4F; 
+}
+footer a{
+    color: #2132F0
+}
+footer ul{
+    margin: 0;padding: 0;list-style: none;display: flex; flex-direction: column
+}
+footer ul li a{
+	display: block; padding: 10px; text-decoration: none; color: #1F1F1F
+}
+footer ul li a:hover{
+	color: red
+}
+.mauden{
+	color: #141414
+}
